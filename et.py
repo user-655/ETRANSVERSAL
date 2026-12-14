@@ -7,6 +7,15 @@ albumes = {
     'AL006': ['Electronica 5.0', 'DJ Phantom', 'electronica', 2023, 'waveSound', False],
 }
 
+catalogo = {
+    'AL001': [9990, 8],
+    'AL002': [11990,0],
+    'AL003': [7990, 15],
+    'AL004': [9990, 4],
+    'AL005': [13990, 2],
+    'AL006': [8990, 7]
+}
+
 def leer_opcion():
 
     print("=========== MENU PRINCIPAL ==========")
@@ -35,8 +44,9 @@ def leer_opcion():
             print("usted puede salir")
 
 
-            def copias_genero(albumes, catalogo, genero):
-                print("ingrese el nombre de genero musical").strip().lower()
+def copias_genero(albumes, catalogo, genero):
+     print("ingrese el nombre de genero musical").strip().lower()
+     
                 
 
 
